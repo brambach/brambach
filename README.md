@@ -8,7 +8,7 @@ My [site](https://brycerambach.com) wears its winter lights through Twelfth Nigh
 
 ### Selected work
 
-<a href="https://brycerambach.com/projects/ai-teammate"><img alt="A text thread where an AI teammate asks a made up bakery to OK a $1,200 invoice, next to four numbers: 3 days to production, 1,000+ merged pull requests in 23 days, 122 production rollouts and 8,400+ tests, up from 626." src="assets/holiday/ai-teammate.jpg" width="100%"></a>
+<a href="https://brycerambach.com/projects/ai-teammate"><img alt="A text thread where an AI teammate asks a made up bakery to OK a $1,200 invoice, next to four numbers: first production deploy in 3 days, 1,000+ merged pull requests in 23 days, 122 production rollouts and 8,400+ tests, up from 626." src="assets/holiday/ai-teammate.jpg" width="100%"></a>
 
 **AI teammate.** Small businesses text it or message it in Slack, and it does real work in their apps. I owned all of it and took it from a forked prototype to production in three weeks. [Read the story](https://brycerambach.com/projects/ai-teammate)
 
@@ -35,14 +35,14 @@ My [site](https://brycerambach.com) wears its winter lights through Twelfth Nigh
 
 | | What it is | Try it | Source |
 | --- | --- | --- | --- |
-| **AI teammate** | AI teammate for small businesses, asks before it acts. 3 days to production. | [the story](https://brycerambach.com/projects/ai-teammate) | not public |
+| **AI teammate** | AI teammate for small businesses, asks before it acts. First production deploy in 3 days | [the story](https://brycerambach.com/projects/ai-teammate) | not public |
 | **Psyche** | AI simulation of a whole town, $0 to run offline | [the story](https://brycerambach.com/projects/psyche) | [psyche](https://github.com/brambach/psyche) |
-| **Dervo** | Mac app for running Claude Code and Codex side by side. Stopped in October 2026. | [the story](https://brycerambach.com/projects/dervo) | [dervo](https://github.com/brambach/dervo) (FSL) |
+| **Dervo** | Mac app that ran Claude Code and Codex side by side. Stopped in October 2026 | [the story](https://brycerambach.com/projects/dervo) | [dervo](https://github.com/brambach/dervo) (FSL) |
 | **Trace** | Finds the corrections you keep repeating to your coding agent and writes them into CLAUDE.md | [trace.brycerambach.com](https://trace.brycerambach.com) | [trace](https://github.com/brambach/trace) |
 | **easeprint** | Chrome extension that reads how a site moves | [easeprint.brycerambach.com](https://easeprint.brycerambach.com) | [easeprint](https://github.com/brambach/easeprint) |
 | **dryline** | Trail forecast for 20 Tahoe and Truckee trails, no AI in the call | [dryline.brycerambach.com](https://dryline.brycerambach.com) | [dryline](https://github.com/brambach/dryline) |
 | **comehome** | Lost pet network for a town | [live demo](https://comehome-ochre.vercel.app/p/juniper-demo) | [comehome](https://github.com/brambach/comehome) |
-| **Arro** | iPhone streak app for families who live apart. Reached TestFlight, then I stopped. | | [arro](https://github.com/brambach/arro) |
+| **Arro** | iPhone streak app for families who live apart. Reached TestFlight, then I stopped | [the story](https://brycerambach.com/projects/arro) | [arro](https://github.com/brambach/arro) |
 | **brycerambach.com** | My portfolio: a four-season lakeside drawn in glowing dots, with holiday lights in winter | [brycerambach.com](https://brycerambach.com) | [portfolio-site](https://github.com/brambach/portfolio-site) |
 
 <img alt="The lake at night with the willow's holiday lights hanging over the water and lit windows on the far shore." src="assets/holiday/footer.jpg" width="100%">
