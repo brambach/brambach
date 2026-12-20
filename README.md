@@ -1,4 +1,4 @@
-I'm Bryce. I live in Lake Tahoe and build software across 3D motion, AI systems, and developer tools.
+I'm Bryce. I'm based in Irvine (from Lake Tahoe) and build software across 3D motion, AI systems, and developer tools.
 
 Currently Founding Engineer at [Benchmark Motion](https://www.benchmarksports.com/), where we build 3D human motion tracking and swing analysis for golf. I also run [Velenic](https://velenic.com), building custom AI teammates and internal ops software for small teams.
 
