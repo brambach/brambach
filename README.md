@@ -1,11 +1,10 @@
 I'm Bryce. I'm based in Irvine (from Lake Tahoe) and build software across 3D motion, AI systems, and developer tools.
 
-Currently Founding Engineer at [Benchmark Motion](https://www.benchmarksports.com/), where we build 3D human motion tracking and swing analysis for golf. I also run [Velenic](https://velenic.com), building custom AI teammates and internal ops software for small teams.
+Currently Founding Engineer at [Benchmark Motion](https://www.benchmarksports.com/), where we build 3D human motion tracking and swing analysis for golf.
 
 ### Now
 
 - **[Benchmark Motion](https://www.benchmarksports.com/)** - Real-time 3D pose tracking and golf swing feedback on mobile.
-- **[Velenic](https://velenic.com)** - Custom AI teammates, tool syncs, and internal ops software shipped in 2 to 3 week sprints.
 
 ### Selected builds
 
@@ -18,4 +17,4 @@ Currently Founding Engineer at [Benchmark Motion](https://www.benchmarksports.co
 
 ---
 
-[brycerambach.com](https://brycerambach.com) · [X](https://x.com/brycerambach) · [LinkedIn](https://www.linkedin.com/in/bryce-rambach/) · [bryce@velenic.com](mailto:bryce@velenic.com)
+[brycerambach.com](https://brycerambach.com) · [X](https://x.com/brycerambach) · [LinkedIn](https://www.linkedin.com/in/bryce-rambach/) · [bryce.rambach@gmail.com](mailto:bryce.rambach@gmail.com)
